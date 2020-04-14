@@ -1,7 +1,7 @@
-### Maximum tile resolution
- MaxTileResolution = TileWidth x TileHeight
+### Maximum tile WxH
+ Max Tile Resolution = TileWidth x TileHeight
 
-To find out how big MaxTileResolution you VRAM can handle you need to experiment. Default value is for ~2GB of VRAM.
+To find out max tile resolution your VRAM can handle you need to experiment (you can use "Create max resolution tile in LR" setting for this). Default value is for ~2GB of VRAM.
 
  ### Tiles overlap
  When creating tiles, they will be overlapping between themselves by size in pixels specified by this value. The bigger value - more time to process tiles with ESRGAN. Improvement from setting this bigger than 16 is questionable.
